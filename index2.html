@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Maqueta prototipo 2</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+     <div class="navbar">
+        <div class="logo">Maquetación Prototipos</div>
+
+        <div class="menu">
+            <a href="index.html">Harold & Angela</a>
+            <a href="index2.html">Kevin & Nicoll</a>
+            <a href="index3.html">Sara & Dahiana</a>
+            <a href="index4.html">Alejandra & Daniel</a>
+            <a href="index5.html">Mariana & Nicoll</a>
+            <a href="index6.html">Ivan & Eduardo</a>
+            <a href="index7.html">Duvan & Yojan</a>
+            <a href="index8.html">Sofia & Gabriela</a>
+            <a href="index9.html">Stefania & Andrea</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <div class="hamburguesa" onclick="toggleMenu()">☰</div>
+
+    <div id="menuHamburguesa" class="menu-desplegable">
+        <div class="botonGris">
+            <a href="index.html">1</a>
+        </div>
+        <div class="botonGris">
+            <a href="index2.html">2</a>
+        </div>
+        <div class="botonGris">
+            <a href="index3.html">3</a>
+        </div>
+        <div class="botonGris">
+            <a href="index4.html">4</a>
+        </div>
+        <div class="botonGris">
+            <a href="index5.html">5</a>
+        </div>
+        <div class="botonGris">
+            <a href="index6.html">6</a>
+        </div>
+        <div class="botonGris">
+            <a href="index7.html">7</a>
+        </div>
+        <div class="botonGris">
+            <a href="index8.html">8</a>
+        </div>
+        <div class="botonNaranja">
+        </div>
+    </div>
+
+    <div class="container-fluid header">
+        <div class="row align-items-center">
+
+            <div class="col-12 col-sm-12 col-md-4 col-lg-3 col-xl-3 col-xxl-3">
+                <div class="imagen-header">
+                <button onclick="irPagina1()">Ir a Página 1</button>
+                <script>
+                function irPagina1() {
+                window.location.href = "index.html";
+                }
+                </script> 
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-12 col-md-8 col-lg-9 col-xl-9 col-xxl-9">
+                <div class="titulo-header"></div>
+                <div class="linea"></div>
+                <div class="linea"></div>
+                <div class="linea"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="container-fluid contenido">
+        <div class="row">
+
+            <!-- IZQUIERDA -->
+            <div class="col-12 col-sm-12 col-md-12 col-lg-8 col-xl-8 col-xxl-8">
+
+                <div class="video-grande"></div>
+
+                <div class="texto-grande"></div>
+                <div class="texto-grande"></div>
+
+                <!-- Cards -->
+                <div class="row mt-4">
+
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-3 col-xl-3 col-xxl-3">
+                        <div class="card-mini"></div>
+                        <div class="linea-mini"></div>
+                        <div class="linea-mini"></div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-3 col-xl-3 col-xxl-3">
+                        <div class="card-mini"></div>
+                        <div class="linea-mini"></div>
+                        <div class="linea-mini"></div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-3 col-xl-3 col-xxl-3">
+                        <div class="card-mini"></div>
+                        <div class="linea-mini"></div>
+                        <div class="linea-mini"></div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-3 col-xl-3 col-xxl-3">
+                        <div class="card-mini"></div>
+                        <div class="linea-mini"></div>
+                        <div class="linea-mini"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- SIDEBAR -->
+            <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4 col-xxl-4 sidebar">
+
+                <!-- Item 1 -->
+                <div class="row item-sidebar align-items-center">
+                    <div class="col-4 col-sm-3 col-md-2 col-lg-4 col-xl-3 col-xxl-3">
+                        <div class="cuadro-rojo rojo1"></div>
+                    </div>
+                    <div class="col-8 col-sm-9 col-md-10 col-lg-8 col-xl-9 col-xxl-9">
+                        <div class="linea"></div>
+                        <div class="linea"></div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="row item-sidebar align-items-center">
+                    <div class="col-4 col-sm-3 col-md-2 col-lg-4 col-xl-3 col-xxl-3">
+                        <div class="cuadro-rojo rojo2"></div>
+                    </div>
+                    <div class="col-8 col-sm-9 col-md-10 col-lg-8 col-xl-9 col-xxl-9">
+                        <div class="linea"></div>
+                        <div class="linea"></div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="row item-sidebar align-items-center">
+                    <div class="col-4 col-sm-3 col-md-2 col-lg-4 col-xl-3 col-xxl-3">
+                        <div class="cuadro-rojo rojo3"></div>
+                    </div>
+                    <div class="col-8 col-sm-9 col-md-10 col-lg-8 col-xl-9 col-xxl-9">
+                        <div class="linea"></div>
+                        <div class="linea"></div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="row item-sidebar align-items-center">
+                    <div class="col-4 col-sm-3 col-md-2 col-lg-4 col-xl-3 col-xxl-3">
+                        <div class="cuadro-rojo rojo4"></div>
+                    </div>
+                    <div class="col-8 col-sm-9 col-md-10 col-lg-8 col-xl-9 col-xxl-9">
+                        <div class="linea"></div>
+                        <div class="linea"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script2.js"></script>
+
+</body>
+
+</html>
