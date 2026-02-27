@@ -6,23 +6,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wireframe Responsivo</title>
     <link rel="stylesheet" href="styles6.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="navbar-custom.css">
 </head>
+
 <body>
     <div class="main-wrapper">
-            <div class="navbar">
-        <div class="logo">Maquetación Prototipos</div>
-        <div class="menu">
-            <a href="index.html">Harold & Angela</a>
-            <a href="index2.html">Kevin & Nicoll</a>
-            <a href="index3.html">Sara & Dahiana</a>
-            <a href="index4.html">Alejandra & Daniel</a>
-            <a href="index5.html">Mariana & Nicoll</a>
-            <a href="index6.html">Ivan & Eduardo</a>
-            <a href="index7.html">Duvan & Yojan</a>
-            <a href="index8.html">Sofia & Gabriela</a>
-            <a href="index9.html">Stefania & Andrea</a>
-        </div>
-    </div>
+        <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Maquetación Prototipos</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Harold & Angela</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index2.html">Kevin & Nicoll</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index3.html">Sara & Dahiana</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index4.html">Alejandra & Daniel</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index5.html">Mariana & Nicoll</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index6.html">Ivan & Eduardo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index7.html">Duvan & Yojan</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index8.html">Sofia & Gabriela</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index9.html">Stefania & Andrea</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
 
         <header>
             <div class="logo-placeholder"></div>
@@ -123,6 +135,8 @@
             window.location.href = "index9.html";
         }
     </script>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="navbar-custom.js"></script>
 </body>
+
 </html>
